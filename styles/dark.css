@@ -1,16 +1,14 @@
-/*
-  Специально для тёмной темы при наличии класса,
-  здесь окажутся стили, которые нужно переопределить принудительно,
-  переключая тему
-*/
-
+/* Класс на html задаёт режим «Неон» поверх системных настроек. */
 :root.theme-dark {
-  /* сохраните этот селектор в приведённом виде.
-    Так стили написанные ниже будут иметь больший вес,
-    чем стили в медиазапросе предпочтений пользователя
-  */
-}
-
-.theme-dark .page {
-  /* Вам также нужно будет написать ряд подобных селекторов */
+  color-scheme: dark;
+  --page-background: #000028;
+  --page-cover: url('../images/cover-image-dark.png');
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --display-title-color: #db00ff;
+  --section-title-color: var(--accent-color);
+  --decoration-color: var(--accent-color);
+  --highlight-text-color: #000028;
+  --menu-hover-border-color: rgb(255 0 112 / 40%);
+  --record-display: inline-flex;
 }

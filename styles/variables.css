@@ -1,4 +1,34 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+/* По умолчанию используются цвета тёмной темы. */
+:root {
+  color-scheme: dark;
+  --page-background: #000028;
+  --page-cover: url('../images/cover-image-dark.png');
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --display-title-color: #db00ff;
+  --section-title-color: var(--accent-color);
+  --decoration-color: var(--accent-color);
+  --highlight-text-color: #000028;
+  --menu-hover-border-color: rgb(255 0 112 / 40%);
+  --record-display: inline-flex;
+  --desktop-title-shadow: #ff0070;
+
+  --page-font: 'IBM Plex Mono', monospace;
+  --text-size: 18px;
+  --display-title-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  --page-padding: 10px;
+  --content-padding: 40px;
+  --section-gap: 50px;
+  --card-gap: 20px;
+  --gallery-gap: 10px;
+}
+
+@media (width >= 768px) {
+  :root {
+    --display-title-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+    --page-padding: 20px;
+    --content-padding: 60px;
+    --section-gap: 80px;
+    --gallery-gap: 20px;
+  }
+}
